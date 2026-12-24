@@ -1,0 +1,7 @@
+da9e0f7293406091010c6809902cf99abb2bcf357eba1d7bda62f662121b5e02  dist/WIRGO-0.4.0-mac-universal.dmg
+e7fa80c6043d6c4db69ef7106c950ac5edf08cc1fa70264e1f745feff412ab1c  dist/WIRGO-0.4.0-mac-universal.zip
+ba8faee983d1f426d4dbb77bdad8c9eac17d5f587ac46d48a1b5a2196f4ea8cc  dist/WIRGO-0.4.0-win-arm64.exe
+bf78a2c98c77dc43ce0f4af54ed5b728a30ca02535806112d69d5ebb47aa4e1a  dist/WIRGO-0.4.0-win-arm64.zip
+5d6f7ac72714a4a72c8975b6d4a7b83014db1b901f5a625327cf2c2e0a25f0d9  dist/WIRGO-0.4.0-win-x64.exe
+b52ff0b7d74c2bb915e8369e0ba72a96dc9a832ff37a063f474c201bfefaa1b0  dist/WIRGO-0.4.0-win-x64.zip
+40082d26311336169b5e4e26ebc78f32af20101e0044af4b210ded88ea79d288  dist/WIRGO-0.4.0-win.exe
